@@ -1,4 +1,4 @@
-![logo](logo.png)
+![logo](images\logo.png)
 
 # Raylib-NASM
 ## About
