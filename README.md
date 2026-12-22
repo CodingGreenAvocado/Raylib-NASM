@@ -1,11 +1,11 @@
 # Raylib-NASM
 ## About
 
-Raylib-NASM is a simple way of connecting Raylib to your NASM project.
+Raylib-NASM is a simple way of connecting Raylib to your 64-bit NASM project. This currently only works for windows but will have Arch Linux support soon!
 
 ## Installation
 
-All you need to do is create a folder with all of the files inside. After that you can modify the main.asm file.
+All you need to do is create a folder with all of the files inside. After that you can modify the main.asm file to change the code. Nothing else needed! See below to know how to run the program. 
 
 ## Example
 ```asm
@@ -61,16 +61,12 @@ main:
 ```
 ## Running
 
-Running NASM projects can sometimes be a hastle, with this all you need is three lines in the terminal:
+Running NASM projects can sometimes be a hassle, with this all you need is three lines in the terminal of your project:
 
 Windows:
 ```
-nasm -f win64 win.asm -o win.obj
-gcc win.obj .\libraylib.a -lopengl32 -lgdi32 -lwinmm -o win.exe                           
-.\win.exe
-```
-Arch:
-```
-TBD
+nasm -f win64 main.asm -o main.obj
+gcc main.obj .\libraylib.a -lopengl32 -lgdi32 -lwinmm -o main.exe                           
+.\main.exe
 ```
 #### This does require GCC and the NASM compiler
