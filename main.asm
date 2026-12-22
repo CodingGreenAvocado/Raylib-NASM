@@ -5,7 +5,7 @@ global main
 
 section .data
     title: db "NASMRaylib", 0
-    title: db "Welcome to NASMRaylib!", 0
+    hello_world: db "Welcome to NASMRaylib!", 0
 
 section .text
 main:
@@ -30,11 +30,11 @@ main:
     mov ecx, 0xFFF5F5F5
     call ClearBackground
 
-    mov ecx, [rel hello_world]
-    mov edx, 400
+    lea rcx, [rel hello_world]
+    mov edx, 200
     mov r8, 225
     mov r9, 20
-    mov dword [rsp + 32], 0xFF000000
+    mov dword [rsp + 32], 0xFFC8C8C8
     call DrawText
 
     call EndDrawing
