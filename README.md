@@ -70,3 +70,7 @@ gcc main.obj .\libraylib.a -lopengl32 -lgdi32 -lwinmm -o main.exe
 .\main.exe
 ```
 #### This does require GCC and the NASM compiler
+
+## License
+
+[MIT](LICENSE)
