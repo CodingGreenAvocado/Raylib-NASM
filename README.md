@@ -67,11 +67,15 @@ Running NASM projects can sometimes be a hassle, with this all you need is three
 
 Windows:
 ```
+.\run.bat
+```
+or
+```
 nasm -f win64 main.asm -o main.obj
 gcc main.obj .\libraylib.a -lopengl32 -lgdi32 -lwinmm -o main.exe                           
 .\main.exe
 ```
-#### This does require GCC and the NASM compiler
+** This does require GCC and the NASM compiler **
 
 ## Credit
 
