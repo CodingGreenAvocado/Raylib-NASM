@@ -8,7 +8,7 @@ Raylib-NASM is a simple way of connecting Raylib to your NASM project.
 All you need to do is create a folder with all of the files inside. After that you can modify the main.asm file.
 
 ## Example
-```
+```asm
 bits 64
 %include "raylib_nasm.inc"
 
