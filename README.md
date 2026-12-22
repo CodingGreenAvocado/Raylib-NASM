@@ -1,7 +1,7 @@
 # Raylib-NASM
 ## About
 
-Raylib-NASM is a simple way of connecting Raylib to your 64-bit NASM project. This currently only works for windows but will have Arch Linux support soon!
+Raylib-NASM is a simple way of connecting Raylib to your 64-bit NASM project. This currently only works for windows but will have Arch Linux support soon! This projects creation was aided by AI.
 
 ## Installation
 
