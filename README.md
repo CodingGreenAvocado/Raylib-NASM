@@ -75,11 +75,11 @@ gcc main.obj .\libraylib.a -lopengl32 -lgdi32 -lwinmm -o main.exe
 
 ## Credit
 
-This is heavily inspired by ASMRay (https://github.com/gAndy50/ASMRay). It is meant to be a product of ASMRay but in NASM (64-bit specificly), not FASM. Both of these projects are an extension of Raylib (https://github.com/raysan5/raylib).
+This is heavily inspired by [ASMRay](https://github.com/gAndy50/ASMRay). It is meant to be a product of ASMRay but in [NASM](64-bit specificly), not FASM. Both of these projects are an extension of [Raylib](https://github.com/raysan5/raylib).
 
 ## Documentation
 
-There is no current Raylib-NASM specific documentation but the Raylib example page (https://www.raylib.com/examples.html), and cheatsheet (https://www.raylib.com/examples.html) can be used all the same.
+There is no current Raylib-NASM specific documentation but the [Raylib example page](https://www.raylib.com/examples.html), and [cheatsheet](https://www.raylib.com/examples.html) can be used all the same.
 
 ## License
 
